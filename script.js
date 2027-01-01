@@ -1,11 +1,6 @@
 'use strict';
 
-/*
- * Add the public repository URL after pushing this folder to GitHub.
- * Example:
- * const REPOSITORY_URL = "https://github.com/FAIZANMUHAMMAD-311/bara-tehni";
- */
-const REPOSITORY_URL = "https://github.com/FAIZANMUHAMMAD-311/pf-2025-bara-tehni-coursework";
+const REPOSITORY_URL = "https://github.com/thefaizanmuhammad/pf-2025-bara-tehni-coursework";
 
 const BOARD_SIZE = 5;
 const STORAGE_KEY = "faizan-bara-tehni-save-v1";
